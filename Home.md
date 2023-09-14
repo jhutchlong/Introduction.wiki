@@ -1,6 +1,6 @@
 Welcome to the Introduction wiki!
 
-#9/13/23
+# 9/13/23
 Last class I learned how to get started with the Spring Initializer. I used the start.spring.io website to generate a .zip file, which I extracted in my Introduction file. I then opened and ran it in IntelliJ. Today I am going to learn about the API architecture for this microservice, create packages, define a Person data model, and create a data access object responsible for creating, deleting, and updating Person objects.
 To start off, I created four packages within the com.example.demo, named api, dao, model, and service. Inside of the model package I created a class called Person and gave it two attributes, id and name. I then made an interface in the dao package called PersonDao with methods to insert a person and add a new person with a random unique ID. Finally, I made a class called FakePersonDataAccessService. Here, I made a list called DB and a method to add the names and ID's of people inserted to this list.
 
