@@ -1,5 +1,9 @@
 Welcome to the Introduction wiki!
 
+#9/13/23
+Last class I learned how to get started with the Spring Initializer. I used the start.spring.io website to generate a .zip file, which I extracted in my Introduction file. I then opened and ran it in IntelliJ. Today I am going to learn about the API architecture for this microservice, create packages, define a Person data model, and create a data access object responsible for creating, deleting, and updating Person objects.
+To start off, I created four packages within the com.example.demo, named api, dao, model, and service. Inside of the model package I created a class called Person and gave it two attributes, id and name. I then made an interface in the dao package called PersonDao with methods to insert a person and add a new person with a random unique ID. Finally, I made a class called FakePersonDataAccessService. Here, I made a list called DB and a method to add the names and ID's of people inserted to this list.
+
 # 9/11/23
 Over the past few days, I've been looking over the Java for Beginners course on IntelliJ. It has been quite helpful to familiarize myself with the specifics of Java programming and refresh my memory on some concepts. I thoroughly completed the first section, and briefly went over the rest of the course. I am already familiar with everything in the course from my experience with programming, but I'm sure it will be a valuable resource to use for Java specific syntax. I will continue to complete this course as the year goes on and as we do more complex things in class.
 
