@@ -1,7 +1,7 @@
 Welcome to the Introduction wiki!
 
-# 9/14/23
-
+# 1:5) The Service and API Controller
+Today, I created a class called PersonService in the Service package and added a method to insert a new person. Then I created a new class called PersonController in the api package, added a reference to the person service, and created a method to add a person. I then went through my code and correctly annotated in so it could work in Spring, instantiating the fakePersonDataAccessService class with @Repository, and using @Service for the service class. I annotated the controller class as a @RestController, and defined the post mapping for requests. I then used Postman to send my first ever request as a json with the name James Bond.
 
 # 9/13/23
 Last class I learned how to get started with the Spring Initializer. I used the start.spring.io website to generate a .zip file, which I extracted in my Introduction file. I then opened and ran it in IntelliJ. Today I am going to learn about the API architecture for this microservice, create packages, define a Person data model, and create a data access object responsible for creating, deleting, and updating Person objects.
