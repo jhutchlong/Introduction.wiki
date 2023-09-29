@@ -1,5 +1,8 @@
 Welcome to the Introduction wiki!
 
+# 1:6) Endpoint to Retrieve Data
+Here I added the functionality to allow retrieving records for a person. I stored all the added people in a list and used java streams to search for a specific person based on their UUID. I then tested my code in Postman and successfully sent get requests for specific people. As of now, when I send a get request with an invalid UUID, I simply get nothing returned instead of any specific error message. I may add a specific error message in the future once I finish my other endpoints.
+
 # 1:5) The Service and API Controller
 Today, I created a class called PersonService in the Service package and added a method to insert a new person. Then I created a new class called PersonController in the api package, added a reference to the person service, and created a method to add a person. I then went through my code and correctly annotated in so it could work in Spring, instantiating the fakePersonDataAccessService class with @Repository, and using @Service for the service class. I annotated the controller class as a @RestController, and defined the post mapping for requests. I then used Postman to send my first ever request as a json with the name James Bond.
 
