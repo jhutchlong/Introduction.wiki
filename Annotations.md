@@ -1,3 +1,5 @@
+Listing and explaining the annotations I've learned about and used.
+
 # @Autowired
 The @Autowired annotation can apply to bean property setter methods, non-setter methods, constructor and properties.
 
