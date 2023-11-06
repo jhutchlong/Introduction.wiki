@@ -10,4 +10,4 @@ The @Qualifier annotation along with @Autowired can be used to remove the confus
 Makes it so that a value must be defined for the parameter and it cannot be passed as null.
 
 # @NotBlank
-Similar to @NotNull, 
+Similar to @NotNull, but it also makes it so that an empty string cannot be passed in.
